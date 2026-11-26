@@ -1,0 +1,7 @@
+numpy>=1.26,<3
+biopython>=1.81
+scipy>=1.11
+pandas>=2.0
+matplotlib>=3.7
+PyYAML>=6.0
+tqdm>=4.66
